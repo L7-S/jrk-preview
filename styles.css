@@ -116,6 +116,14 @@ svg {
   height: 0;
   overflow: hidden;
 }
+.visually-hidden-copy {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
 button:focus-visible,
 a:focus-visible,
 input:focus-visible,
@@ -1028,6 +1036,80 @@ dialog[open] {
 }
 .legal-dialog {
   max-width: 600px;
+}
+.email-dialog {
+  max-width: 480px;
+}
+.email-dialog-topic {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.email-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+.email-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 58px;
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fafcfe;
+  transition: border-color 160ms var(--ease), background 160ms var(--ease);
+}
+.email-option:hover {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+}
+.email-option-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.email-option-text strong {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.email-option-text span {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.email-option .icon {
+  color: var(--brand);
+  width: 18px;
+  height: 18px;
+}
+.email-copy-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+.email-copy-address {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.email-copy-button {
+  min-height: 44px;
+  padding: 8px 14px;
+  gap: 8px;
+  flex-shrink: 0;
 }
 .legal-content p {
   color: var(--muted);
