@@ -94,7 +94,7 @@ document.querySelectorAll("dialog").forEach((dialog) => {
 });
 
 const products = window.JRK_PRODUCTS || [];
-const ASSET_VERSION = "20261126f";
+const ASSET_VERSION = "20261129b";
 function versionedAsset(source) {
   if (!source) return source;
   return source.includes("?") ? source : `${source}?v=${ASSET_VERSION}`;

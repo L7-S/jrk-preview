@@ -107,4 +107,10 @@
 
   <!-- 4. "Life Sciences" CALLIGRAPHIC SCRIPT (Locked from x=148 to x=431) -->
   <text x="148" y="424" font-family="&#39;Monotype Corsiva&#39;, &#39;Zapf Chancery&#39;, &#39;URW Chancery L&#39;, &#39;Apple Chancery&#39;, &#39;Palatino Linotype&#39;, &#39;Georgia&#39;, serif" font-size="44" font-style="italic" fill="#231f20">Life Sciences</text>
+
+  <!-- 5. REGISTERED TRADEMARK MARK (R) -->
+  <g fill="none" stroke="#231f20" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="441" cy="124" r="14.5" stroke-width="2.5" />
+    <path stroke-width="2.5" d="M435.8 131.6 V116.4 H442.0 C445.5 116.4 447.2 118.1 447.2 120.6 C447.2 123.1 445.3 124.7 442.0 124.7 H435.8 M441.8 124.7 L447.0 131.6" />
+  </g>
 </svg>

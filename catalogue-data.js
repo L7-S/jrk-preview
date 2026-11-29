@@ -218,7 +218,7 @@ window.JRK_PRODUCTS = [
     category: "Tablets",
     form: "Nutritional supplement tablets",
     composition:
-      "N-Acetylcysteine 600 mg, Myo-Inositol 1000 mg, D-Chiro Inositol 50 mg, L-Methylfolate 350 mcg, Chromium Picolinate 200 mcg, Vitamin D3 1000 IU, Vitamin B6 2 mg, Vitamin B12 2.5 mcg, Zinc 10 mg & Selenium 55 mcg",
+      "Myo-Inositol 550 mg, N-Acetylcysteine 300 mg, Fenugreek Extract 200 mg, D-Chiro Inositol 13.8 mg, Berberine 50 mg, Vitex Agnus Extract 50 mg, Chromium Picolinate 100 mcg & Vitamin D3 1000 IU",
     packSize: "10 × 10 tablets",
     images: [
       "assets/products/multiova-front.webp",
@@ -244,5 +244,42 @@ window.JRK_PRODUCTS = [
       "Ayurvedic proprietary formulation (for relief from pain & burning of piles)",
     packSize: "30 capsules",
     images: ["assets/products/happiest-morning-front.webp"],
+  },
+  {
+    id: "ppsure-40",
+    name: "PPSURE-40",
+    category: "Tablets",
+    form: "Gastro-resistant tablets",
+    composition: "Pantoprazole Sodium IP equivalent to Pantoprazole 40 mg",
+    packSize: "10 × 10 tablets",
+    images: [
+      "assets/products/ppsure-40-front.webp",
+      "assets/products/ppsure-40-back.webp",
+    ],
+  },
+  {
+    id: "phosphorid-400",
+    name: "PHOSPHORID-400",
+    category: "Tablets",
+    form: "Film-coated tablets",
+    composition: "Sevelamer Carbonate 400 mg",
+    packSize: "10 × 10 tablets",
+    images: [
+      "assets/products/phosphorid-400-front.webp",
+      "assets/products/phosphorid-400-back.webp",
+    ],
+  },
+  {
+    id: "capbro-bm",
+    name: "CAPBRO-BM",
+    category: "Tablets",
+    form: "Film-coated bilayer tablets",
+    composition:
+      "Acebrophylline (SR) 200 mg, Bilastine 20 mg & Montelukast 10 mg",
+    packSize: "10 × 10 tablets",
+    images: [
+      "assets/products/capbro-bm-front.webp",
+      "assets/products/capbro-bm-back.webp",
+    ],
   },
 ];
