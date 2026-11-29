@@ -314,92 +314,6 @@ const CONTACT_EMAIL = "jrklifescience@gmail.com";
 const reachOutCard = document.querySelector("#reach-out-card");
 const contactSection = document.querySelector("#contact");
 const contactEmailCta = document.querySelector("#contact-email-cta");
-const contactEmailLink = document.querySelector("#contact-email-link");
-const emailDialog = document.querySelector("#email-dialog");
-const emailDialogTopic = document.querySelector("#email-dialog-topic");
-const emailOptGmail = document.querySelector("#email-opt-gmail");
-const emailOptOutlook = document.querySelector("#email-opt-outlook");
-const emailOptMailto = document.querySelector("#email-opt-mailto");
-const emailCopyButton = document.querySelector("#email-copy-button");
-
-let activeEnquiry = {
-  topic: "Business enquiry — JRK Life Sciences",
-  body: "Hello JRK Life Sciences,\n\nI would like to enquire about your medicines and distribution partnerships.",
-  custom: false,
-};
-
-function copySyncFallback(text, container) {
-  const helper = document.createElement("textarea");
-  helper.value = text;
-  helper.setAttribute("readonly", "");
-  helper.className = "visually-hidden-copy";
-  container.append(helper);
-  helper.focus({ preventScroll: true });
-  helper.select();
-  helper.setSelectionRange(0, text.length);
-  let copied = false;
-  try {
-    copied = document.execCommand("copy");
-  } catch {
-    copied = false;
-  }
-  helper.remove();
-  return copied;
-}
-
-async function copyTextFallback(text, container = document.body) {
-  // Run synchronous execCommand copy first while user activation is active inside modal dialogs / file:// pages.
-  if (copySyncFallback(text, container)) return true;
-  if (navigator.clipboard?.writeText) {
-    try {
-      await navigator.clipboard.writeText(text);
-      return true;
-    } catch {
-      return false;
-    }
-  }
-  return false;
-}
-
-function openEmailDialog(topic, body) {
-  if (!emailDialog) return;
-  const sub = encodeURIComponent(topic);
-  const msg = encodeURIComponent(body);
-  emailDialogTopic.textContent = `Subject: ${topic}`;
-  emailOptGmail.href =
-    `https://mail.google.com/mail/?view=cm&fs=1&to=${CONTACT_EMAIL}&su=${sub}&body=${msg}`;
-  emailOptOutlook.href =
-    `https://outlook.live.com/mail/0/deeplink/compose?to=${CONTACT_EMAIL}&subject=${sub}&body=${msg}`;
-  emailOptMailto.href = `mailto:${CONTACT_EMAIL}?subject=${sub}&body=${msg}`;
-  const labelSpan = emailCopyButton.querySelector("span");
-  const iconUse = emailCopyButton.querySelector("use");
-  if (labelSpan) labelSpan.textContent = "Copy email";
-  if (iconUse) iconUse.setAttribute("href", "#i-copy");
-  openDialog(emailDialog);
-}
-
-let copyTimer;
-emailCopyButton?.addEventListener("click", async () => {
-  const ok = await copyTextFallback(CONTACT_EMAIL, emailDialog || document.body);
-  const labelSpan = emailCopyButton.querySelector("span");
-  const iconUse = emailCopyButton.querySelector("use");
-  if (ok) {
-    if (labelSpan) labelSpan.textContent = "Copied";
-    if (iconUse) iconUse.setAttribute("href", "#i-check");
-    clearTimeout(copyTimer);
-    copyTimer = setTimeout(() => {
-      if (labelSpan) labelSpan.textContent = "Copy email";
-      if (iconUse) iconUse.setAttribute("href", "#i-copy");
-    }, 2500);
-  }
-});
-
-[contactEmailLink, contactEmailCta].forEach((link) => {
-  link?.addEventListener("click", (event) => {
-    event.preventDefault();
-    openEmailDialog(activeEnquiry.topic, activeEnquiry.body);
-  });
-});
 
 document.addEventListener("click", (event) => {
   const button = event.target.closest("[data-enquiry]");
@@ -413,7 +327,6 @@ document.addEventListener("click", (event) => {
   const body = product
     ? `Hello JRK Life Sciences,\n\nI would like to enquire about ${product.name} (${product.composition}), pack ${product.packSize}.`
     : `Hello JRK Life Sciences,\n\nI would like to enquire about ${topic.toLowerCase()}.`;
-  activeEnquiry = { topic, body, custom: true };
   if (contactEmailCta) {
     contactEmailCta.href =
       `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(topic)}&body=${encodeURIComponent(body)}`;

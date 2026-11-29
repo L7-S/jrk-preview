@@ -20,9 +20,9 @@
     <link rel="preload" href="assets/manrope-regular.ttf" as="font"
       type="font/ttf" crossorigin>
     <link rel="preload" href="assets/medicine.jpg" as="image">
-    <link rel="stylesheet" href="styles.css?v=20261129c">
+    <link rel="stylesheet" href="styles.css?v=20261129d">
     <script src="catalogue-data.js?v=20261129b" defer></script>
-    <script src="app.js?v=20261129c" defer></script>
+    <script src="app.js?v=20261129d" defer></script>
   </head>
   <body>
     <svg class="icon-library" xmlns="http://www.w3.org/2000/svg"
@@ -89,10 +89,6 @@
       <symbol id="i-leaf" viewBox="0 0 24 24">
         <path
           d="M20 3c-8-1-16 3-16 10a7 7 0 0 0 7 7c7 0 10-9 9-17ZM4 21 15 10" />
-      </symbol>
-      <symbol id="i-copy" viewBox="0 0 24 24">
-        <rect x="9" y="9" width="11" height="11" rx="2" />
-        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
       </symbol>
     </svg>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -285,9 +281,7 @@
                 <div>
                   <span class="contact-detail-label">Email</span>
                   <div class="contact-detail-value">
-                    <a id="contact-email-link"
-                      href="mailto:jrklifescience@gmail.com"
-                      target="_top">jrklifescience@gmail.com</a>
+                    <a href="mailto:jrklifescience@gmail.com">jrklifescience@gmail.com</a>
                   </div>
                 </div>
               </div>
@@ -310,8 +304,7 @@
               </div>
             </div>
             <a id="contact-email-cta" class="button button-primary contact-cta"
-              href="mailto:jrklifescience@gmail.com"
-              target="_top"><span>Email our team</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+              href="mailto:jrklifescience@gmail.com"><span>Email our team</span><svg class="icon"><use href="#i-arrow"/></svg></a>
           </div>
         </div>
       </section>
@@ -405,39 +398,6 @@
       <div
         class="dialog-header"><h2 id="legal-title"></h2><button class="icon-button" data-close-dialog aria-label="Close information"><svg class="icon"><use href="#i-close"/></svg></button></div>
       <div id="legal-content" class="legal-content"></div>
-    </dialog>
-    <dialog id="email-dialog" class="email-dialog" tabindex="-1"
-      aria-labelledby="email-dialog-title">
-      <div class="dialog-header">
-        <div><span class="eyebrow">Direct email</span><h2 id="email-dialog-title">Send an email</h2></div>
-        <button class="icon-button" data-close-dialog
-          aria-label="Close email options"><svg class="icon"><use href="#i-close"/></svg></button>
-      </div>
-      <p id="email-dialog-topic" class="email-dialog-topic"></p>
-      <div class="email-options">
-        <a id="email-opt-gmail" class="email-option" target="_blank"
-          rel="noopener noreferrer">
-          <span class="email-option-text"><strong>Gmail</strong><span>Compose in Gmail app or web</span></span>
-          <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
-        </a>
-        <a id="email-opt-outlook" class="email-option" target="_blank"
-          rel="noopener noreferrer">
-          <span class="email-option-text"><strong>Outlook</strong><span>Compose in Outlook</span></span>
-          <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
-        </a>
-        <a id="email-opt-mailto" class="email-option" target="_top">
-          <span class="email-option-text"><strong>Default mail app</strong><span>Open device mail client</span></span>
-          <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
-        </a>
-      </div>
-      <div class="email-copy-box">
-        <span class="email-copy-address">jrklifescience@gmail.com</span>
-        <button id="email-copy-button" type="button"
-          class="button button-outline email-copy-button">
-          <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
-          <span>Copy email</span>
-        </button>
-      </div>
     </dialog>
   </body>
 </html>
